@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ВелоДрайв - Прогулки на велосипедах</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Навигация -->
+  <nav id="navbar">
+    <div class="logo">Вело<span>Драйв</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" onclick="closeMenu()">О нас</a></li>
+      <li><a href="#routes" onclick="closeMenu()">Маршруты</a></li>
+      <li><a href="#gallery" onclick="closeMenu()">Галерея</a></li>
+      <li><a href="#reviews" onclick="closeMenu()">Отзывы</a></li>
+      <li><a href="#cta" onclick="closeMenu()">Контакты</a></li>
+    </ul>
+    <div class="burger" id="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Откройте город <span>на двух колёсах</span></h1>
+      <p>Увлекательные велопрогулки по живописным маршрутам. Отдых, спорт и новые впечатления каждый день.</p>
+      <div class="hero-buttons">
+        <a href="#routes" class="btn btn-primary">Выбрать маршрут</a>
+        <a href="#gallery" class="btn btn-outline">Смотреть фото</a>
+      </div>
+    </div>
+    <div class="scroll-hint"><span></span></div>
+  </section>
+
+  <!-- О нас -->
+  <section class="about" id="about">
+    <div class="section-title fade-in">
+      <h2>Почему <span>выберут нас</span></h2>
+      <p>Мы создаём незабываемые впечатления для любителей велосипедных прогулок</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card fade-in">
+        <div class="icon">🗺️</div>
+        <h3>Уникальные маршруты</h3>
+        <p>Тщательно продуманные тропы через парки, набережные и скрытые уголки города</p>
+      </div>
+      <div class="about-card fade-in">
+        <div class="icon">🚲</div>
+        <h3>Велосипеды включены</h3>
+        <p>Предоставляем комфортные велосипеды любого типа - от городских до горных</p>
+      </div>
+      <div class="about-card fade-in">
+        <div class="icon">👨‍🏫</div>
+        <h3>Опытные гиды</h3>
+        <p>Наши гиды знают каждый поворот и расскажут историю каждого места</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Маршруты -->
+  <section id="routes">
+    <div class="section-title fade-in">
+      <h2>Наши <span>маршруты</span></h2>
+      <p>Выберите прогулку по душе - от лёгких прогулок до настоящих приключений</p>
+    </div>
+    <div class="routes-grid">
+      <div class="route-card fade-in">
+        <img src="Images/velosiped_park_derevia_209376_1920x1080.jpg" alt="Парковый маршрут">
+        <div class="route-info">
+          <h3>Парковая классика</h3>
+          <p>Прогулка по главным паркам города с остановками у достопримечательностей</p>
+          <div class="route-meta">
+            <span class="distance">12 км</span>
+            <span class="difficulty easy">Лёгкий</span>
+          </div>
+        </div>
+      </div>
+      <div class="route-card fade-in">
+        <img src="Images/velosiped_osen_derevia_115909_1920x1080.jpg" alt="Набережная">
+        <div class="route-info">
+          <h3>Вдоль реки</h3>
+          <p>Живописный путь по набережной с видами на воду и мосты</p>
+          <div class="route-meta">
+            <span class="distance">18 км</span>
+            <span class="difficulty medium">Средний</span>
+          </div>
+        </div>
+      </div>
+      <div class="route-card fade-in">
+        <img src="Images/velosiped_transport_derevia_185505_1920x1080.jpg" alt="Горный маршрут">
+        <div class="route-info">
+          <h3>Холмы и леса</h3>
+          <p>Приключенческий маршрут через лесные тропы и холмистую местность</p>
+          <div class="route-meta">
+            <span class="distance">30 км</span>
+            <span class="difficulty hard">Сложный</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Статистика -->
+  <section class="stats">
+    <div class="stats-grid">
+      <div class="stat-item fade-in">
+        <h3 id="stat1">0</h3>
+        <p>Проведённых прогулок</p>
+      </div>
+      <div class="stat-item fade-in">
+        <h3 id="stat2">0</h3>
+        <p>Счастливых клиентов</p>
+      </div>
+      <div class="stat-item fade-in">
+        <h3 id="stat3">0</h3>
+        <p>Уникальных маршрутов</p>
+      </div>
+      <div class="stat-item fade-in">
+        <h3 id="stat4">0</h3>
+        <p>Лет опыта</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Галерея -->
+  <section class="gallery" id="gallery">
+    <div class="section-title fade-in">
+      <h2>Фото <span>прогулок</span></h2>
+      <p>Яркие моменты из наших велопутешествий</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item fade-in" onclick="openLightbox(this)">
+        <img src="Images/velosiped_les_derevia_166718_240x320.jpg" alt="Велопрогулка 1">
+        <div class="overlay"><span>+</span></div>
+      </div>
+      <div class="gallery-item fade-in" onclick="openLightbox(this)">
+        <img src="Images/velosiped_mtb_chernyj_152969_240x320.jpg" alt="Велопрогулка 2">
+        <div class="overlay"><span>+</span></div>
+      </div>
+      <div class="gallery-item fade-in" onclick="openLightbox(this)">
+        <img src="Images/velosiped_palmy_tropiki_123592_240x320.jpg" alt="Велопрогулка 3">
+        <div class="overlay"><span>+</span></div>
+      </div>
+      <div class="gallery-item fade-in" onclick="openLightbox(this)">
+        <img src="Images/velosiped_solnechnyj_svet_leto_124357_240x320.jpg" alt="Велопрогулка 4">
+        <div class="overlay"><span>+</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Отзывы -->
+  <section id="reviews">
+    <div class="section-title fade-in">
+      <h2>Что говорят <span>клиенты</span></h2>
+      <p>Отзывы тех, кто уже прокатился с нами</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p>Невероятная прогулка! Маршрут по набережной - просто сказка. Гид рассказывал интересные истории, а виды были потрясающие.</p>
+        <div class="review-author">
+          <div class="review-avatar">А</div>
+          <div>
+            <div class="name">Анна Петрова</div>
+            <div class="role">Участница прогулки</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p>Брали горный маршрут - адреналин зашкаливал! Отличная организация, всё продумано до мелочей. Обязательно вернёмся!</p>
+        <div class="review-author">
+          <div class="review-avatar">Д</div>
+          <div>
+            <div class="name">Дмитрий Козлов</div>
+            <div class="role">Активный турист</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p>Идеальный выходной! Катались всей семьёй, даже дети были в восторге. Велосипеды удобные, маршрут безопасный.</p>
+        <div class="review-author">
+          <div class="review-avatar">М</div>
+          <div>
+            <div class="name">Мария Сидорова</div>
+            <div class="role">Мама двоих детей</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="cta">
+    <div class="fade-in">
+      <h2>Готовы к приключению?</h2>
+      <p>Забронируйте велопрогулку прямо сейчас и получите скидку 15% на первый маршрут!</p>
+      <a href="#" class="btn btn-dark" onclick="alert('Спасибо за интерес! Это демо-лендинг 🚲')">Забронировать</a>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer>
+    <p>© 2026 <span>ВелоДрайв</span>. Все права защищены. Создано с ❤️ для любителей велосипедов.</p>
+  </footer>
+
+  <!-- Лайтбокс -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-close">✕</div>
+    <img id="lightboxImg" src="" alt="Фото">
+  </div>
+
+  <!-- Скрипты -->
+   <script src="script.js"></script>
+</body>
+</html>
